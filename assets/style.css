@@ -1,0 +1,9 @@
+// Enqueue plugin styles
+function cfp_enqueue_styles() {
+    wp_enqueue_style(
+        'college-faq-style',
+        plugin_dir_url(__FILE__) . 'assets/style.css'
+    );
+}
+
+add_action('wp_enqueue_scripts', 'cfp_enqueue_styles');
